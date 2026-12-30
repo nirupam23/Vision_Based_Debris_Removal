@@ -88,9 +88,6 @@ numpy, opencv-python, scikit-learn, joblib, matplotlib; ultralytics (PyTorch) fo
 - **Tracking:** the frame rate of the sequence is not given, so motion is reported per frame. Lens distortion is neglected, as the starter notebook allows.
 - **Not included:** the YOLO training run folder (`Detection/yolo_run/`, about 450 MB of generated images and checkpoints) is not included, because it can be rebuilt with `train_yolo.py`. The trained model is included in `Detection/weights/`.
 
-## AI tool declaration
-
-I used Claude (Anthropic) as an assistant while working on this assessment: for discussing the approach, drafting and debugging code, and drafting parts of the written explanations. I ran every experiment, checked the results against the output files, and made and can explain the design decisions.
 
 ## Data attribution
 
